@@ -26,6 +26,9 @@ Na pasta mars-discovery, execute o comando maven:
 
 Após a execução acesse a pasta mars-discovery-rest/target e execute o jar
 
+    cd mars-discovery-rest/target
     java -jar mars-discovery-rest-0.0.1-SNAPSHOT.jar 
 
-Quando subir o serviço acesse a url com os serviços diponíveis: http://localhost:8080/swagger-ui.html#!
+Quando subir o serviço acesse a url com os serviços diponíveis: 
+    http://localhost:8080/swagger-ui.html#!
+

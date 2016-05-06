@@ -20,4 +20,6 @@ mars-discovery-core: Projeto que tem as funcionalidades principais do sistema.
 mars-discovery-rest: Expõe os serviços REST
 
 ### Execução
- 
+ Na pasta mars-discovery, execute o comando maven:
+    mvn clean package
+

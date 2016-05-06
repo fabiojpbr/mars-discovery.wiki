@@ -1,10 +1,13 @@
-# Esta página é para mostrar o json para executar uma lista de comando de diversas sondas:
+## Esta página é para mostrar json dos serviços que executam os comandos das Sondas
 
-Metódo: PUT
-Path:'/mars-discovery/plateau/{plateauName}/probe'
+### Serviço para executar uma sequencia de comandos de várias sondas
+
+Método: PUT
+
+Path:/mars-discovery/plateau/{plateauName}/probe
 
 Exemplo de Json
-`
+```json
 [  
    {  
       "probeName":{  
@@ -32,4 +35,19 @@ Exemplo de Json
          "M"
       ]
    }
-]`
+]```
+
+
+### Serviço para executar uma sequencia de comandos de uma Sonda
+
+Método: PUT
+
+Path:/mars-discovery/plateau/{plateauName}/probe/{probeName}
+
+Exemplo de Json
+```json
+[  
+   "M",
+   "M"
+]
+```
